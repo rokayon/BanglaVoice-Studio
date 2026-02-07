@@ -1,0 +1,158 @@
+2026-02-07 16:45:39,638 | INFO | Transcription (upload): আজকি অফিসে যাওয়ার সময় পাঁচটি গাড়ি দেখেছি। অফিসে ছয়টি ল্যাপটপ আছে দুইটি কম্পিউটার এবং একটি মাউস। অফিসে আসলে তিরিশ মিনিট সময় লাগে যেখানে এক মিনিটের দূরত্ব প্রায় পনেরো মিনিটের চেয়েও বেশি।
+2026-02-07 16:46:15,328 | INFO | Loading BengaliAI Whisper STT model and processor...
+2026-02-07 16:46:15,329 | INFO | STT Model Device: CPU
+2026-02-07 16:46:19,096 | INFO | STT Model loaded successfully
+2026-02-07 16:46:31,923 | INFO | Upload VAD chunks: total=27, speech=18
+2026-02-07 16:47:09,803 | INFO | Transcription (upload): আজকি অফিসে যাওয়ার সময় পাঁচটি গাড়ি দেখেছি। অফিসে ছয়টি ল্যাপটপ আছে দুইটি কম্পিউটার এবং একটি মাউস। অফিসে আসলে তিরিশ মিনিট সময় লাগে যেখানে এক মিনিটের দূরত্ব প্রায় পনেরো মিনিটের চেয়েও বেশি।
+2026-02-07 16:50:54,836 | INFO | Loading BengaliAI Whisper STT model and processor...
+2026-02-07 16:50:54,837 | INFO | STT Model Device: CPU
+2026-02-07 16:50:58,320 | INFO | STT Model loaded successfully
+2026-02-07 16:51:12,777 | INFO | Upload speech chunk 1: 1.00s-2.00s
+2026-02-07 16:51:12,792 | INFO | Upload speech chunk 2: 2.00s-3.00s
+2026-02-07 16:51:12,805 | INFO | Upload speech chunk 3: 3.00s-4.00s
+2026-02-07 16:51:12,817 | INFO | Upload speech chunk 4: 4.00s-5.00s
+2026-02-07 16:51:12,855 | INFO | Upload speech chunk 5: 7.00s-8.00s
+2026-02-07 16:51:12,868 | INFO | Upload speech chunk 6: 8.00s-9.00s
+2026-02-07 16:51:12,881 | INFO | Upload speech chunk 7: 9.00s-10.00s
+2026-02-07 16:51:12,893 | INFO | Upload speech chunk 8: 10.00s-11.00s
+2026-02-07 16:51:12,906 | INFO | Upload speech chunk 9: 11.00s-12.00s
+2026-02-07 16:51:12,944 | INFO | Upload speech chunk 10: 14.00s-15.00s
+2026-02-07 16:51:12,957 | INFO | Upload speech chunk 11: 15.00s-16.00s
+2026-02-07 16:51:12,970 | INFO | Upload speech chunk 12: 16.00s-17.00s
+2026-02-07 16:51:12,983 | INFO | Upload speech chunk 13: 17.00s-18.00s
+2026-02-07 16:51:12,997 | INFO | Upload speech chunk 14: 18.00s-19.00s
+2026-02-07 16:51:13,010 | INFO | Upload speech chunk 15: 19.00s-20.00s
+2026-02-07 16:51:13,023 | INFO | Upload speech chunk 16: 20.00s-21.00s
+2026-02-07 16:51:13,061 | INFO | Upload speech chunk 17: 23.00s-24.00s
+2026-02-07 16:51:13,073 | INFO | Upload speech chunk 18: 24.00s-25.00s
+2026-02-07 16:51:13,092 | INFO | Upload VAD chunks: total=27, speech=18
+2026-02-07 16:51:47,461 | INFO | Transcription (upload): আজকি অফিসে যাওয়ার সময় পাঁচটি গাড়ি দেখেছি। অফিসে ছয়টি ল্যাপটপ আছে দুইটি কম্পিউটার এবং একটি মাউস। অফিসে আসলে তিরিশ মিনিট সময় লাগে যেখানে এক মিনিটের দূরত্ব প্রায় পনেরো মিনিটের চেয়েও বেশি।
+2026-02-07 16:54:40,858 | INFO | Loading BengaliAI Whisper STT model and processor...
+2026-02-07 16:54:40,859 | INFO | STT Model Device: CPU
+2026-02-07 16:54:51,386 | INFO | Loading BengaliAI Whisper STT model and processor...
+2026-02-07 16:54:51,387 | INFO | STT Model Device: CPU
+2026-02-07 16:54:54,906 | INFO | STT Model loaded successfully
+2026-02-07 16:55:06,892 | INFO | Upload speech chunk 1: 1.00s-2.00s
+2026-02-07 16:55:23,739 | INFO | Upload chunk 1 text: আজকে
+2026-02-07 16:55:23,752 | INFO | Upload speech chunk 2: 2.00s-3.00s
+2026-02-07 16:55:41,423 | INFO | Upload chunk 2 text: অফিসে যাওয়ার সময়।
+2026-02-07 16:55:41,438 | INFO | Upload speech chunk 3: 3.00s-4.00s
+2026-02-07 16:55:58,260 | INFO | Upload chunk 3 text: ময় পাঁচটা
+2026-02-07 16:55:58,273 | INFO | Upload speech chunk 4: 4.00s-5.00s
+2026-02-07 16:56:16,460 | INFO | Upload chunk 4 text: একটা গাড়ি দেখেছি।
+2026-02-07 16:56:16,502 | INFO | Upload speech chunk 5: 7.00s-8.00s
+2026-02-07 16:56:33,027 | INFO | Upload chunk 5 text: অফিসের
+2026-02-07 16:56:33,040 | INFO | Upload speech chunk 6: 8.00s-9.00s
+2026-02-07 16:56:50,169 | INFO | Upload chunk 6 text: ছয়টি ল্যাপটপ আছে
+2026-02-07 16:56:50,182 | INFO | Upload speech chunk 7: 9.00s-10.00s
+2026-02-07 16:57:06,295 | INFO | Upload chunk 7 text: <>
+2026-02-07 16:57:06,309 | INFO | Upload speech chunk 8: 10.00s-11.00s
+2026-02-07 16:57:24,100 | INFO | Upload chunk 8 text: দুইটা কম্পিউটার।
+2026-02-07 16:57:24,114 | INFO | Upload speech chunk 9: 11.00s-12.00s
+2026-02-07 16:57:41,169 | INFO | Upload chunk 9 text: এবং একটি মাউস।
+2026-02-07 16:57:41,209 | INFO | Upload speech chunk 10: 14.00s-15.00s
+2026-02-07 16:57:58,005 | INFO | Upload chunk 10 text: অফিসে।
+2026-02-07 16:57:58,018 | INFO | Upload speech chunk 11: 15.00s-16.00s
+2026-02-07 16:58:14,725 | INFO | Upload chunk 11 text: তে আসলে
+2026-02-07 16:58:14,738 | INFO | Upload speech chunk 12: 16.00s-17.00s
+2026-02-07 16:58:32,383 | INFO | Upload chunk 12 text: তিরিশ মিনিট
+2026-02-07 16:58:32,396 | INFO | Upload speech chunk 13: 17.00s-18.00s
+2026-02-07 16:58:36,838 | INFO | Client connected
+2026-02-07 16:58:36,841 | INFO | Updated stream config: sr=16000, ch=1, width=2
+2026-02-07 16:58:39,031 | INFO | Speech started
+2026-02-07 16:58:40,995 | INFO | Speech ended
+2026-02-07 16:58:53,209 | INFO | Upload chunk 13 text: সময় লাগে যেখানে
+2026-02-07 16:58:53,232 | INFO | Upload speech chunk 14: 18.00s-19.00s
+2026-02-07 16:59:07,976 | INFO | Transcription: আমি আজকে ঘুরতে যাবো।
+2026-02-07 16:59:08,002 | INFO | Speech started
+2026-02-07 16:59:08,048 | INFO | Speech ended
+2026-02-07 16:59:08,115 | INFO | Speech started
+2026-02-07 16:59:08,187 | INFO | Speech ended
+2026-02-07 16:59:14,418 | INFO | Upload chunk 14 text: না।
+2026-02-07 16:59:14,432 | INFO | Upload speech chunk 15: 19.00s-20.00s
+2026-02-07 16:59:35,460 | INFO | Upload chunk 15 text: পাঁচ মিনিটের দৌড়োত।
+2026-02-07 16:59:35,477 | INFO | Upload speech chunk 16: 20.00s-21.00s
+2026-02-07 16:59:38,179 | INFO | Transcription: তুমি কি আমার সাথে আজকে বাহিরে বেরোতে পারবা? সবকিছু মিলিয়ে বাহিরে যেতে গেলে আজকে বেশ কিছুক্ষণ সময় লাগবে।
+2026-02-07 16:59:52,061 | INFO | Upload chunk 16 text: তো?
+2026-02-07 16:59:52,099 | INFO | Upload speech chunk 17: 23.00s-24.00s
+2026-02-07 17:00:09,591 | INFO | Upload chunk 17 text: প্রায় পনেরো মিনিট
+2026-02-07 17:00:09,605 | INFO | Upload speech chunk 18: 24.00s-25.00s
+2026-02-07 17:00:27,170 | INFO | Upload chunk 18 text: টের চেয়েও বেশি।
+2026-02-07 17:00:27,191 | INFO | Upload VAD chunks: total=27, speech=18
+2026-02-07 17:01:02,776 | INFO | Transcription (upload): আজকি অফিসে যাওয়ার সময় পাঁচটি গাড়ি দেখেছি। অফিসে ছয়টি ল্যাপটপ আছে দুইটি কম্পিউটার এবং একটি মাউস। অফিসে আসলে তিরিশ মিনিট সময় লাগে যেখানে এক মিনিটের দূরত্ব প্রায় পনেরো মিনিটের চেয়েও বেশি।
+2026-02-07 17:02:57,500 | INFO | Loading BengaliAI Whisper STT model and processor...
+2026-02-07 17:02:57,501 | INFO | STT Model Device: CPU
+2026-02-07 17:03:01,032 | INFO | STT Model loaded successfully
+2026-02-07 17:03:07,750 | INFO | Client connected
+2026-02-07 17:03:07,758 | INFO | Updated stream config: sr=16000, ch=1, width=2
+2026-02-07 17:03:09,912 | INFO | Speech started
+2026-02-07 17:03:17,926 | INFO | Speech ended
+2026-02-07 17:03:19,890 | INFO | Speech started
+2026-02-07 17:03:24,932 | INFO | Speech ended
+2026-02-07 17:03:55,563 | INFO | Transcription: সঠিক এ আই তে একটি কাজ হয়েছে যে কাজের মধ্যে সবাইকে আজকে খাওয়ানো হবে। অন্যদিকে আজকে বাসায় যেতে তাড়াতাড়ি হবে অন্যদিনের তুলনায়।
+2026-02-07 17:04:25,725 | INFO | Client connected
+2026-02-07 17:04:25,726 | INFO | Updated stream config: sr=16000, ch=1, width=2
+2026-02-07 17:04:28,837 | INFO | Speech started
+2026-02-07 17:04:30,797 | INFO | Speech ended
+2026-02-07 17:04:32,853 | INFO | Speech started
+2026-02-07 17:04:34,815 | INFO | Speech ended
+2026-02-07 17:04:58,023 | INFO | Transcription: আমি বাহিরে যাবো। তুমি কি আমার সাথে আজকে বাহিরে যাবো?
+2026-02-07 17:08:12,096 | INFO | Client connected
+2026-02-07 17:08:12,097 | INFO | Updated stream config: sr=16000, ch=1, width=2
+2026-02-07 17:08:20,036 | INFO | Client connected
+2026-02-07 17:08:20,038 | INFO | Updated stream config: sr=16000, ch=1, width=2
+2026-02-07 17:08:23,149 | INFO | Speech started
+2026-02-07 17:08:25,119 | INFO | Speech ended
+2026-02-07 17:08:43,572 | INFO | Transcription: আমি বাংলায় কথা বলি
+2026-02-07 17:08:46,109 | INFO | Speech started
+2026-02-07 17:08:50,109 | INFO | Speech ended
+2026-02-07 17:09:10,469 | INFO | Transcription: তুমি কি চাও আমি আজকে বাহিরে যাই?
+2026-02-07 17:09:12,120 | INFO | Speech started
+2026-02-07 17:09:13,150 | INFO | Speech ended
+2026-02-07 17:09:14,090 | INFO | Speech started
+2026-02-07 17:09:15,111 | INFO | Speech ended
+2026-02-07 17:09:33,177 | INFO | Transcription: ভাই, ভাই, খইছে।
+2026-02-07 17:09:33,209 | INFO | Speech started
+2026-02-07 17:09:33,317 | INFO | Speech ended
+2026-02-07 17:09:33,332 | INFO | Speech started
+2026-02-07 17:09:33,345 | INFO | Speech ended
+2026-02-07 17:10:01,082 | INFO | Transcription: একটা বইয়েস ইটা দিছি, এরফরে ইটা দিছি। এখন আপনাকে, এখন আপনাকে যে আবার এখনো যে কথা বলতিছি ইটাও জানায়াট হবে কিন্তু অনেক টাইম লাগবে।
+2026-02-07 17:10:01,095 | INFO | Speech started
+2026-02-07 17:10:01,123 | INFO | Speech ended
+2026-02-07 17:10:01,136 | INFO | Speech started
+2026-02-07 17:10:01,165 | INFO | Speech ended
+2026-02-07 17:10:23,260 | INFO | Client connected
+2026-02-07 17:10:23,270 | INFO | Updated stream config: sr=16000, ch=1, width=2
+2026-02-07 17:10:25,384 | INFO | Speech started
+2026-02-07 17:10:28,159 | INFO | Transcription: ফাস্ট হয় নাই। ইটা শেষ হওয়ার পরেই ম্যাফ্রনেট ডাক দিছে। ইটা ওয়েট করেন দেখবেন যাগের দুইডা বাজতেছে।
+2026-02-07 17:10:28,159 | INFO | Client disconnected
+2026-02-07 17:10:28,362 | INFO | Speech ended
+2026-02-07 17:10:31,348 | INFO | Speech started
+2026-02-07 17:10:34,338 | INFO | Speech ended
+2026-02-07 17:11:03,151 | INFO | Transcription: আমি আজকে অফিসে যাবো। অন্যদিকে আমি অফিসে যে বাসায় যাবো।
+2026-02-07 17:11:48,827 | INFO | Loading BengaliAI Whisper STT model and processor...
+2026-02-07 17:11:48,828 | INFO | STT Model Device: CPU
+2026-02-07 17:11:52,413 | INFO | STT Model loaded successfully
+2026-02-07 17:11:57,557 | INFO | Client connected
+2026-02-07 17:11:57,559 | INFO | Updated stream config: sr=16000, ch=1, width=2
+2026-02-07 17:11:59,641 | INFO | Speech started
+2026-02-07 17:12:00,660 | INFO | Speech ended
+2026-02-07 17:12:21,266 | INFO | Transcription: আমি অফিসে যাবো।
+2026-02-07 17:12:21,296 | INFO | Speech started
+2026-02-07 17:12:21,325 | INFO | Speech ended
+2026-02-07 17:12:40,146 | INFO | Transcription: আমি বাসায় যাবো
+2026-02-07 17:12:45,631 | INFO | Speech started
+2026-02-07 17:12:48,609 | INFO | Speech ended
+2026-02-07 17:13:08,678 | INFO | Transcription: ডান। অফ করি দিলাম ভাই তাহলে।
+2026-02-07 18:00:14,652 | INFO | Loading BengaliAI Whisper STT model and processor...
+2026-02-07 18:00:14,653 | INFO | STT Model Device: CPU
+2026-02-07 18:00:18,351 | INFO | STT Model loaded successfully
+2026-02-07 18:04:30,275 | INFO | Client connected
+2026-02-07 18:04:30,284 | INFO | Updated stream config: sr=16000, ch=1, width=2
+2026-02-07 18:04:31,453 | INFO | Speech started
+2026-02-07 18:04:35,366 | INFO | Speech ended
+2026-02-07 18:04:56,222 | INFO | Transcription: আমাকে তুমি জানাও আজকে কিবার?
+2026-02-07 18:04:56,248 | INFO | Speech started
+2026-02-07 18:04:56,315 | INFO | Speech ended
+2026-02-07 18:05:14,895 | INFO | Transcription: তুমি কি বলতে পারো? আমি কে?
+2026-02-07 18:05:14,895 | INFO | Client disconnected

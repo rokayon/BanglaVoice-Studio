@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+torch
+torchaudio
+numpy
+faster-whisper
+silero-vad
+transformers
+librosa
+soundfile
+websockets

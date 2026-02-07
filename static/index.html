@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BanglaVoice Studio</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div>
+        <p class="chip">Realtime Bengali ASR</p>
+        <h1>BanglaVoice Studio</h1>
+        <p class="muted">Stream your microphone and get live transcriptions.</p>
+      </div>
+      <div class="status-card">
+        <div class="status-label">Status</div>
+        <div id="status" class="status">Idle</div>
+        <div class="meter">
+          <div id="level" class="meter-fill"></div>
+        </div>
+        <div class="meter-label">Mic level</div>
+      </div>
+    </header>
+
+    <section class="controls card">
+      <button id="startBtn" class="primary">Start Mic</button>
+      <button id="stopBtn" disabled>Stop Mic</button>
+      <div class="field">
+        <label>WebSocket URL</label>
+        <input id="wsUrl" type="text" value="ws://127.0.0.1:8000/ws/asr" />
+      </div>
+      <div class="field">
+        <label>Sample Rate</label>
+        <input id="sr" type="text" value="16000" disabled />
+      </div>
+      <div class="field">
+        <label>Channels</label>
+        <input id="ch" type="text" value="1" disabled />
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Transcription</h3>
+        <div id="live" class="live"></div>
+        <div id="transcript" class="transcript"></div>
+      </div>
+      <div class="card">
+        <h3>Events</h3>
+        <div id="events" class="events"></div>
+      </div>
+    </section>
+
+    <section class="card upload">
+      <h3>Upload Recorded Audio</h3>
+      <p class="muted">Drag and drop a WAV/MP3 file, or select one to transcribe.</p>
+      <div id="dropzone" class="dropzone">
+        <div>
+          <strong>Drop audio here</strong>
+          <div class="muted">or click to choose</div>
+        </div>
+        <input id="fileInput" type="file" accept="audio/*" />
+      </div>
+      <button id="uploadBtn" class="primary" disabled>Transcribe Upload</button>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
